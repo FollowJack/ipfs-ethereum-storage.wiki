@@ -15,7 +15,7 @@ Further notes/credits:
 Wikipedia: https://en.wikipedia.org/wiki/InterPlanetary_File_System
 
 Brainstorming:
-Differences between BitTorrent and IPFS  (Credits: https://github.com/ipfs/notes/issues/208)
+Differences between BitTorrent and IPFS  (Credits: https://github.com/ipfs/notes/issues/208)  
 The main distinction I'm aware of is the fact that BitTorrent relies on torrent files, each of which contains a content-addressed manifest of the blocks that make up particular content. This has some ramifications:
 
 forces you to choose what is in each torrent file -- ie. do you create one huge torrent file for all of your datasets or do you make a torrent file per-dataset?
