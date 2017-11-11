@@ -10,6 +10,7 @@ Files are identified by their hashes, so it's caching-friendly.
 What?  
 
 How?  
+Local web ui: http://localhost:5001/ipfs
 
 Further notes/credits:   
 Wikipedia: https://en.wikipedia.org/wiki/InterPlanetary_File_System
